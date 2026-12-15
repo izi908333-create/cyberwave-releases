@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyberwave — лаунчер Minecraft для Windows</title>
+<link rel="icon" href="Cyberwave.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10111c;color:#faf6ef;font:16px/1.55 "Segoe UI",sans-serif}
+main{width:min(1200px,92%);margin:auto}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+header,nav,.brand,.cta,.modes,footer{display:flex;align-items:center}header,footer{justify-content:space-between;padding:24px 0}
+.brand{font-size:22px;font-weight:750;letter-spacing:-.7px;gap:12px}svg{width:28px;flex:none}
+nav{gap:30px;color:#c2c5d7;font-size:15px}
+.hero{isolation:isolate;position:relative;border-radius:24px;overflow:hidden;background:#171a32;box-shadow:inset 0 0 0 1px #ffffff1a}
+.scene,.scene:after,.scene div{position:absolute;inset:0}.scene{z-index:-1;overflow:hidden}
+.scene div{background:center 33.333% / cover no-repeat;image-rendering:pixelated;transition:opacity .75s;opacity:0}
+.scene div:first-child,.scene div.active{opacity:1}
+.scene:after{content:"";background:linear-gradient(90deg,#090c20f5 0%,#0a0e20cf 26%,#0a0c2000 63%),linear-gradient(0deg,#10111cb3,transparent 24%)}
+.copy{padding:clamp(42px,5vw,76px) 5%;max-width:580px}
+.label{font-size:13px;letter-spacing:2px;font-weight:700;color:#ffd098;text-transform:uppercase}
+h1{font-size:clamp(50px,6vw,86px);letter-spacing:-.055em;line-height:1;margin:20px 0}
+p{color:#bec2d6;margin:0}.copy p{max-width:365px;color:#e0e2ef;font-size:19px;text-shadow:0 1px 5px #14142b}
+.cta{background:#ffd199;color:#221b21;gap:13px;width:fit-content;justify-content:center;border-radius:13px;padding:16px 24px;font-weight:700;font-size:18px;margin:34px 0 11px;box-shadow:0 5px 22px #140b2755}
+.cta:hover{background:#ffe0b8;text-decoration:none}.cta svg{width:20px}.meta{color:#d3d3e1;font-size:14px}
+.modes{position:absolute;bottom:22px;right:24px;padding:4px;border-radius:13px;background:#10111ce8;border:1px solid #ffffff26}
+button{font:inherit;font-size:14px;color:#d8d8ea;border:none;background:none;cursor:pointer;padding:7px 15px;border-radius:9px}button[aria-pressed=true]{background:#ffd199;color:#211826;font-weight:600}
+h2{font-size:30px;letter-spacing:-1px;margin:40px 0 18px}ol{display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:16px;list-style:none}
+li{border:1px solid #ffffff12;background:#191b2b;padding:23px;border-radius:16px}
+li b{font:700 14px Consolas,monospace;color:#ffca8c}h3{margin:8px 0 7px;font-size:20px}
+details{padding:17px 0;border-top:1px solid #ffffff20}summary{cursor:pointer;font-weight:600}
+details p{margin-top:12px;max-width:800px}details a,footer a{color:#ffd199}code{display:block;font-size:14px;overflow-wrap:anywhere;color:#90dada;margin:10px 0}
+footer{color:#9c9fb6;font-size:14px;border-top:1px solid #ffffff20;margin-top:12px}
+@media(max-width:850px){ol{grid-template-columns:1fr}.modes{right:14px;bottom:14px}.copy{padding-bottom:84px}.scene:after{background:linear-gradient(90deg,#090c20ef,transparent 105%)}}
+@media(max-width:620px){nav a:first-child{display:none}nav{gap:13px;font-size:13px}.brand{font-size:18px;gap:6px}.brand svg{width:22px}header{padding:16px 0}
+.hero{background:#1b1e33}.scene{height:240px}.scene div{background-position:73% 33.333%;background-size:auto 148%}.scene:after{background:linear-gradient(0deg,#1b1e33,transparent 32%)}
+.modes{bottom:auto;top:173px;right:12px}.copy{padding:240px 20px 25px}.copy p{font-size:16px}.cta{width:100%;font-size:16px;padding:14px 6px;margin-top:24px}.meta{text-align:center;font-size:12px}h1{font-size:clamp(36px,11vw,56px);margin:12px 0}h2{font-size:25px}footer{flex-wrap:wrap;gap:10px}}
+@media(prefers-reduced-motion:reduce){.scene div{transition:none}}
+</style>
+<main>
+<header><div class="brand"><svg viewBox="0 0 14 14" fill="#ffd199"><path d="M1 6h2V4h2V2h4v2h2v2h2v2h-1v5H8V9H6v4H2V8H1z"/></svg>Cyberwave</div>
+<nav><a href="#start">Установка</a><a href="#help">Помощь</a><a href="https://github.com/izi908333-create/cyberwave-releases/releases/tag/v1.0.0">GitHub ↗</a></nav></header>
+<section class="hero">
+<div class="scene" aria-hidden="true"><div style="background-image:url(night.png)"></div><div style="background-image:url(day.png)"></div><div style="background-image:url(dusk.png)"></div></div>
+<div class="copy"><div class="label">Лаунчер Minecraft · 1.0.0</div>
+<h1>Cyberwave</h1>
+<p>Выбери сборку, загрузи свой скин и заходи на сервер. Лаунчер сам установит игру и моды.</p>
+<a class="cta" href="https://github.com/izi908333-create/cyberwave-releases/releases/download/v1.0.0/CyberwaveSetup.exe"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M1 3l8-1v7H1zm9-1 9-1v8h-9zM1 10h8v8l-8-1zm9 0h9v9l-9-1z"/></svg>Скачать для Windows</a>
+<div class="meta">Windows x64 &nbsp; · &nbsp; 49,7 МБ &nbsp; · &nbsp; Minecraft 26.1.2</div></div>
+<div class="modes" role="group" aria-label="Освещение фона"><button aria-pressed="false" data-id="1">День</button><button aria-pressed="false" data-id="2">Закат</button><button aria-pressed="true" data-id="0">Ночь</button></div>
+</section>
+<h2 id="start">Как начать играть</h2>
+<ol><li><b>01</b><h3>Установи лаунчер</h3><p>Скачай CyberwaveSetup.exe и нажми «Установить и открыть».</p></li>
+<li><b>02</b><h3>Выбери сборку</h3><p>Lite для слабых ПК, Standard для обычной игры или Ultra с шейдерами.</p></li>
+<li><b>03</b><h3>Заходи в игру</h3><p>Введи ник, нажми «Установить» и дождись загрузки. Выбери сервер или одиночную игру.</p></li></ol>
+<h2 id="help">Вопросы об установке</h2>
+<details><summary>У меня уже есть Cyberwave. Как обновиться?</summary><p>Открой лаунчер и дождись проверки. Если появилась кнопка «Обновить», нажми её. Если кнопки нет и версия старее 1.0.0, закрой лаунчер и запусти установщик.</p></details>
+<details><summary>Почему Windows показывает «Неизвестный издатель»?</summary><p>У установщика 1.0.0 нет цифровой подписи издателя Windows. SmartScreen может предупредить о запуске. Не отключай защиту. Проверь источник файла и сравни SHA-256 с <a href="https://github.com/izi908333-create/cyberwave-releases/releases/tag/v1.0.0">релизом на GitHub</a>. Если сумма отличается или есть сомнения, не запускай файл.</p><code>F8291C77CF3189B2D2F6455F052FED2EA675D004BC426DCF74B1CDC6FDAB097D</code></details>
+<details><summary>Как выбрать папку для игры?</summary><p>До первой загрузки открой «Меню» → «Настройки» → «Папка Minecraft». При выборе новой папки старые миры останутся на прежнем месте.</p></details>
+<footer>Cyberwave · Windows x64<a href="#start">К установке ↑</a></footer>
+</main>
+<script>
+const buttons=document.querySelectorAll('button'),layers=document.querySelectorAll('.scene div');
+buttons.forEach(b=>b.onclick=()=>{buttons.forEach(v=>v.setAttribute('aria-pressed',v===b));layers.forEach((l,i)=>l.classList.toggle('active',i===Number(b.dataset.id)))});
+</script>
+</html>
